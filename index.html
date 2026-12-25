@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>应用首页 · Rclone Drive Backup</title>
+  <meta name="description" content="用本机的 rclone 备份、校验和恢复自己的 Google Drive 文件。">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">
+    <svg viewBox="0 0 36 36" width="34" height="34" fill="none" aria-hidden="true">
+      <rect width="36" height="36" rx="10" fill="#143553"/>
+      <path d="M8 12h19l-4-4M28 24H9l4 4" stroke="#f5c179" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M11 18h14" stroke="#93dcd0" stroke-width="2.4" stroke-linecap="round"/>
+    </svg>
+    Rclone Drive Backup
+  </a>
+  <nav aria-label="网站导航">
+    <a href="./" aria-current="page">应用首页</a>
+    <a href="privacy.html">隐私政策</a>
+    <a href="terms.html">使用条款</a>
+  </nav>
+</header>
+<main id="main">
+  <div class="hero">
+    <section>
+      <div class="kicker">个人桌面应用</div>
+      <h1>Rclone Drive Backup</h1>
+      <p class="intro">用本机上的 rclone 将选定的文件备份到自己的 Google Drive，核对副本，需要时再恢复到本机。</p>
+      <p lang="en" class="secondary">A personal desktop configuration for backing up, verifying and restoring selected files with rclone and Google Drive.</p>
+    </section>
+    <svg class="illustration" viewBox="0 0 322 210" role="img" aria-label="本机文件与云端备份之间的传输示意图" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.2" fill="#c6d7dc"/></pattern></defs>
+      <rect x="4" y="5" width="314" height="200" rx="25" fill="url(#dots)"/>
+      <g stroke="#126b6b" stroke-width="3">
+        <path d="M103 141H191Q208 141 208 124V104" stroke-dasharray="3 7"/>
+        <path d="M194 78H107Q90 78 90 95V115" stroke-dasharray="3 7"/>
+        <path d="m140 72-7 6 7 6m17 51 7 6-7 6"/>
+      </g>
+      <g stroke="#143553" stroke-width="3.2">
+        <path d="M32 121q0-8 8-8h33l11 11h38q8 0 8 8v39q0 8-8 8H40q-8 0-8-8Z" fill="#f5c179"/>
+        <path d="M41 179q-7 0-6-8l8-32q1-5 7-5h83q8 0 6 8l-8 31q-2 6-9 6Z" fill="#ffe1ad"/>
+        <path d="M194 108a26 26 0 0 1 0-52 38 38 0 0 1 74 9 22 22 0 0 1-1 43Z" fill="#dbefeb"/>
+        <path d="m217 79 10 10 21-23" stroke="#126b6b" stroke-width="4.5"/>
+      </g>
+    </svg>
+  </div>
+  <section class="content">
+    <h2>文件如何传输</h2>
+    <p>此配置仅供所有者本人使用。备份命令在所有者的设备上运行，通过 Google Drive API 传输文件。此网站是公开的说明页，不提供登录或文件上传功能。</p>
+    <h2>为什么需要 Google 授权</h2>
+    <p>应用使用 <code>drive.file</code> 权限管理它创建或获准访问的文件和文件夹。它可以读取、写入和核对这些文件，也可以按用户指令更新或删除它们。应用不申请访问整个云端硬盘的权限。</p>
+    <p class="links"><a href="privacy.html">隐私政策 <span lang="en">Privacy Policy</span></a><a href="terms.html">使用条款 <span lang="en">Terms of Use</span></a></p>
+  </section>
+</main>
+<footer>
+  <span>Rclone Drive Backup</span>
+  <span>更新于 <time datetime="2026-12-25">2026 年 12 月 25 日</time></span>
+</footer>
+</body>
+</html>
